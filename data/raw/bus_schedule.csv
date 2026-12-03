@@ -1,0 +1,5 @@
+route,departure_time,pickup_point,days
+R1,07:15,Satiana Road,Mon-Fri
+R2,07:30,Jaranwala Road,Mon-Fri
+R3,07:45,Canal Road,Mon-Fri
+R4,08:00,Ghulam Muhammad Abad,Mon-Sat
